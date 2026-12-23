@@ -9,7 +9,7 @@
 #include <Arduino.h>
 
 // USER CONFIGURATION - Override these in your .ino AFTER #include "MLX90642.h"
-#define MLX90642_ADDR 0x66  // I2C bit address of the MLX90642
+#define MLX90642_ADDR 0x33  // I2C bit address of the MLX90642
 #define NUM_PIXELS 768      // number of pixels
 #define FRAME_ADDR 0x342C   // Starting address for pixel data in RAM
 #define REFRESH_RATE 4      // Refresh rates (0x11F0 bits 0:2): 2:2Hz,3:4Hz,4:8Hz,5:16Hz, default: 8Hz
